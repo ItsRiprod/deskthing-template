@@ -5,7 +5,7 @@ class ServerPlugin implements ServerPluginInterface {
         console.log("Installing Server Plugin...");
     }
     public async uninstall(): Promise<void> {
-        console.log("Installing Server Plugin...");
+        console.log("Uninstalling Server Plugin...");
     }
     // Server plugin logic goes here
 }
